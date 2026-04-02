@@ -1,3 +1,34 @@
 <resources>
     <string name="app_name">Filmstash</string>
+
+    <!-- Lista de Fabricantes -->
+    <string-array name="manufacturers_array">
+        <item>Kodak</item>
+        <item>Fujifilm</item>
+        <item>Ilford</item>
+        <item>Foma</item>
+        <item>Lomography</item>
+        <item>Ferrania</item>
+        <item>Cinestill</item>
+        <item>Adox</item>
+        <item>Kentmere</item>
+        <item>Rollei</item>
+        <item>Bergger</item>
+        <item>Kosmo Foto</item>
+        <item>Street Candy</item>
+        <item>Dubblefilm</item>
+        <item>Washi</item>
+    </string-array>
+
+    <!-- Lista de Formatos -->
+    <string-array name="formats_array">
+        <item>135</item>
+        <item>120</item>
+        <item>220</item>
+        <item>4x5</item>
+        <item>8x10</item>
+        <item>110</item>
+        <item>126</item>
+        <item>APS</item>
+    </string-array>
 </resources>
